@@ -24,7 +24,7 @@ import org.testng.annotations.Parameters;
 public class BaseClass {
 	
 //Declared WebDriver as class variable (Globally)	
- static WebDriver driver;
+ public static WebDriver driver;
 public Logger logger;
 public Properties p;
 	
@@ -44,7 +44,9 @@ public Properties p;
 		switch(br.toLowerCase()) {
 		
 		case "chrome" : driver = new ChromeDriver(); break;
-		case "edge" : driver = new EdgeDriver(); break;
+		case "edge" : 
+			System.setProperty("webdriver.edge.driver", System.getProperty("user.dir") + "\\WebDrivers\\msedgedriver.exe");	
+		driver = new EdgeDriver(); break;
 		default : System.out.println("Invalid Browser"); break;
 		}
 		

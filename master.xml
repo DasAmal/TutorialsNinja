@@ -5,7 +5,7 @@
 <listener class-name="utilities.ExtentReportsManager"></listener>
 </listeners>
   
-    <parameter name="browser" value="edge"/> <!-- or edge -->
+    <parameter name="browser" value="chrome"/> <!-- or edge -->
     <test name="MyTest">
         <classes>
         <class name="testCases.TC001_AccountRegistration"/>

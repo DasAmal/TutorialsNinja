@@ -34,8 +34,8 @@ public class ExtentReportsManager implements ITestListener {
 	repName = "Test-Report-" + timeStamp + ".html";
 	sparkReporter = new ExtentSparkReporter(".\\reports\\" + repName); //Specify location. //either this or System.getProperty("user.dir")
 	
-	sparkReporter.config().setDocumentTitle("Opencart Automation Report"); //title of report
-	sparkReporter.config().setReportName("opencart Functional Testing"); //name of the report
+	sparkReporter.config().setDocumentTitle("Orange HRM Automation Report"); //title of report
+	sparkReporter.config().setReportName("Orange HRM Functional Testing"); //name of the report
 	sparkReporter.config().setTheme(Theme.DARK);
 	
 	extent = new ExtentReports();

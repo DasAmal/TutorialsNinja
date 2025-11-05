@@ -1,49 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+<testng-results ignored="0" total="2" passed="1" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-07-18T16:19:37 CEST" name="Failed suite [Suite]" finished-at="2025-07-18T16:19:54 CEST" duration-ms="16364">
+  <suite started-at="2025-11-05T23:06:50 CET" name="Suite" finished-at="2025-11-05T23:07:12 CET" duration-ms="22060">
     <groups>
       <group name="regression">
-        <method signature="TC001_AccountRegistration.verify_account_registration()[pri:0, instance:testCases.TC001_AccountRegistration@6ed3ccb2]" name="verify_account_registration" class="testCases.TC001_AccountRegistration"/>
+        <method signature="TC001_AccountRegistration.verify_account_registration()[pri:0, instance:testCases.TC001_AccountRegistration@185a6e9]" name="verify_account_registration" class="testCases.TC001_AccountRegistration"/>
       </group> <!-- regression -->
+      <group name="sanity">
+        <method signature="TC_002MyAccount.verify_Account_login()[pri:0, instance:testCases.TC_002MyAccount@1fa121e2]" name="verify_Account_login" class="testCases.TC_002MyAccount"/>
+      </group> <!-- sanity -->
     </groups>
-    <test started-at="2025-07-18T16:19:37 CEST" name="MyTest(failed)" finished-at="2025-07-18T16:19:54 CEST" duration-ms="16364">
+    <test started-at="2025-11-05T23:06:50 CET" name="MyTest" finished-at="2025-11-05T23:07:12 CET" duration-ms="22060">
       <class name="testCases.TC001_AccountRegistration">
-        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC001_AccountRegistration@6ed3ccb2]" started-at="2025-07-18T16:19:37 CEST" name="setup" finished-at="2025-07-18T16:19:41 CEST" duration-ms="3361" status="PASS">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC001_AccountRegistration@185a6e9]" started-at="2025-11-05T23:06:50 CET" name="setup" finished-at="2025-11-05T23:06:54 CET" duration-ms="4100" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[edge]]>
+                <![CDATA[chrome]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verify_account_registration()[pri:0, instance:testCases.TC001_AccountRegistration@6ed3ccb2]" started-at="2025-07-18T16:19:41 CEST" name="verify_account_registration" finished-at="2025-07-18T16:19:52 CEST" duration-ms="11443" status="FAIL">
+        <test-method signature="verify_account_registration()[pri:0, instance:testCases.TC001_AccountRegistration@185a6e9]" started-at="2025-11-05T23:06:54 CET" name="verify_account_registration" finished-at="2025-11-05T23:07:06 CET" duration-ms="11681" status="FAIL">
           <exception class="java.lang.AssertionError">
             <message>
               <![CDATA[expected [Your Account Has Been Created!] but found [no such element: Unable to locate element: {"method":"xpath","selector":"//h1[normalize-space()='Your Account Has Been Created!']"}
-  (Session info: MicrosoftEdge=138.0.3351.95)
+  (Session info: chrome=141.0.7390.125)
 For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
 Build info: version: '4.32.0', revision: 'd17c8aa950'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [c5f00c3c8ccc4de7372fa398f89844dd, findElement {using=xpath, value=//h1[normalize-space()='Your Account Has Been Created!']}]
-Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 138.0.3351.95, fedcm:accounts: true, ms:edgeOptions: {debuggerAddress: localhost:52735}, msedge: {msedgedriverVersion: 138.0.3351.83 (16e2a7bef320..., userDataDir: C:\Users\amald\AppData\Loca...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52735/devtoo..., se:cdpVersion: 138.0.3351.95, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: c5f00c3c8ccc4de7372fa398f89844dd]]]>
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a523f3b2f11de748e89b6fe545f12fa7, findElement {using=xpath, value=//h1[normalize-space()='Your Account Has Been Created!']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.125, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\amald\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54465}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54465/devtoo..., se:cdpVersion: 141.0.7390.125, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a523f3b2f11de748e89b6fe545f12fa7]]]>
             </message>
             <full-stacktrace>
               <![CDATA[java.lang.AssertionError: expected [Your Account Has Been Created!] but found [no such element: Unable to locate element: {"method":"xpath","selector":"//h1[normalize-space()='Your Account Has Been Created!']"}
-  (Session info: MicrosoftEdge=138.0.3351.95)
+  (Session info: chrome=141.0.7390.125)
 For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
 Build info: version: '4.32.0', revision: 'd17c8aa950'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [c5f00c3c8ccc4de7372fa398f89844dd, findElement {using=xpath, value=//h1[normalize-space()='Your Account Has Been Created!']}]
-Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 138.0.3351.95, fedcm:accounts: true, ms:edgeOptions: {debuggerAddress: localhost:52735}, msedge: {msedgedriverVersion: 138.0.3351.83 (16e2a7bef320..., userDataDir: C:\Users\amald\AppData\Loca...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52735/devtoo..., se:cdpVersion: 138.0.3351.95, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: c5f00c3c8ccc4de7372fa398f89844dd]
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a523f3b2f11de748e89b6fe545f12fa7, findElement {using=xpath, value=//h1[normalize-space()='Your Account Has Been Created!']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.125, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\amald\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54465}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54465/devtoo..., se:cdpVersion: 141.0.7390.125, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a523f3b2f11de748e89b6fe545f12fa7]
 at org.testng.Assert.fail(Assert.java:111)
 at org.testng.Assert.failNotEquals(Assert.java:1590)
 at org.testng.Assert.assertEqualsImpl(Assert.java:150)
@@ -77,11 +80,32 @@ at java.base/java.lang.Thread.run(Thread.java:1583)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verify_account_registration -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC001_AccountRegistration@6ed3ccb2]" started-at="2025-07-18T16:19:52 CEST" name="tearDown" finished-at="2025-07-18T16:19:54 CEST" duration-ms="1242" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC001_AccountRegistration@185a6e9]" started-at="2025-11-05T23:07:06 CET" name="tearDown" finished-at="2025-11-05T23:07:07 CET" duration-ms="1172" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- testCases.TC001_AccountRegistration -->
-    </test> <!-- MyTest(failed) -->
-  </suite> <!-- Failed suite [Suite] -->
+      <class name="testCases.TC_002MyAccount">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_002MyAccount@1fa121e2]" started-at="2025-11-05T23:07:07 CET" name="setup" finished-at="2025-11-05T23:07:10 CET" duration-ms="2281" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_Account_login()[pri:0, instance:testCases.TC_002MyAccount@1fa121e2]" started-at="2025-11-05T23:07:10 CET" name="verify_Account_login" finished-at="2025-11-05T23:07:11 CET" duration-ms="1358" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_Account_login -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_002MyAccount@1fa121e2]" started-at="2025-11-05T23:07:11 CET" name="tearDown" finished-at="2025-11-05T23:07:12 CET" duration-ms="1122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_002MyAccount -->
+    </test> <!-- MyTest -->
+  </suite> <!-- Suite -->
 </testng-results>

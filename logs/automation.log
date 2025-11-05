@@ -1,1 +1,2 @@
-16:19:42.716 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - ****Clicked on Continue****
+23:07:47.241 [TestNG-tests-1] INFO  testCases.TC_002MyAccount - ***Providing Details***
+23:07:47.338 [TestNG-tests-1] INFO  testCases.TC_002MyAccount - ****Clicked on Login****
